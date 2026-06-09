@@ -23,7 +23,7 @@ let phrases = [
 
 function getRandomElement(items) {
   let randIndex = Math.floor(Math.random() * items.length);
-  return arr[randIndex];
+  return items[randIndex];
 }
 
 let randomElement = getRandomElement(phrases);
